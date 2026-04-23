@@ -1,0 +1,1 @@
+OpenAI has announced a new series of reasoning models designed to spend more time thinking before they respond. They can reason through complex tasks and solve harder problems than previous models in science, coding, and math. However, the company warned that these models may be slower to respond than standard GPT models.

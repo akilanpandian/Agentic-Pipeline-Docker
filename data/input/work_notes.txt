@@ -1,0 +1,7 @@
+Team standup:
+
+Action required: Akilan needs to finish the multi-agent project by tonight.
+
+IMPORTANT: The client meeting is scheduled for 10:00 AM tomorrow.
+
+We need to start looking into the documentation for the new API.
